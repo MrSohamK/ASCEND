@@ -2,7 +2,8 @@ import { DatabaseSync, type SQLInputValue } from 'node:sqlite'
 import { mkdirSync, readFileSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { seed } from '../db/seed'
-export const hosted = () => !!process.env.VERCEL || process.env.ASCEND_PREVIEW === '1'
+export const hosted = () =>
+  process.env.ASCEND_BUILD_PREVIEW === '1' || !!process.env.VERCEL || process.env.ASCEND_PREVIEW === '1'
 export function connect(path = process.env.ASCEND_DB || 'local/ascend.sqlite', time = Date.now()) {
   if (path !== ':memory:') {
     if (hosted()) throw Error('Local storage disabled in preview')

@@ -1,6 +1,7 @@
 import type { NextConfig } from 'next'
 const config: NextConfig = {
   poweredByHeader: false,
+  env: { ASCEND_BUILD_PREVIEW: process.env.ASCEND_PREVIEW === '1' || process.env.VERCEL ? '1' : '0' },
   devIndicators: false,
   outputFileTracingRoot: process.cwd(),
   outputFileTracingIncludes: { '/*': ['./db/*.sql', './.preview-key'] },

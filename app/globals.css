@@ -1185,3 +1185,15 @@ body:has(dialog[open]) {
     transition: none !important;
   }
 }
+
+@media (max-width: 640px) {
+  .welcome {
+    background-position: 64% center;
+  }
+  .welcome h1 {
+    max-width: 84%;
+  }
+  .welcome p {
+    max-width: 73%;
+  }
+}

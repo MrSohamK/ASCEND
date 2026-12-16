@@ -1,0 +1,10 @@
+export const assistants=[
+ ['Career & Interview','Rehearse a clear interview answer','Help me structure a project story','Use a real example. What was the constraint? Name one decision you made, the outcome and what you learned. Practise saying it in 90 seconds.','No hiring guarantees.'],
+ ['AI & Technology','Plan a small technical experiment','How do I start learning AI?','Choose a public dataset. Predict one column with a simple baseline, hold out a test set and compare your next model to that baseline.','Never share credentials or proprietary code.'],
+ ['Fashion & Grooming','Build versatile outfits','Suggest a casual office outfit','Try a textured overshirt, a plain tee and straight trousers. Check the dress code and adapt the fabric to your climate.','Style only, no skin treatment.'],
+ ['Fitness Education','Understand everyday movement','How do I make movement a habit?','Pick a comfortable activity and pair it with an existing cue, like a break after lunch. Make room for rest. Ask a qualified professional about personal limitations.','General education only. No medical or diet plans.'],
+ ['Communication Practice','Practise a conversation','How can I ask for feedback?','Try asking “Was there a point in the presentation where I lost you?” Pause and listen before responding.','Respect boundaries and consent.'],
+ ['Philosophy & Reflection','Explore ideas and books','Give me a question about meaning','What small activity would you keep doing even if nobody noticed? Consider how that fits with creating meaning through action.','No therapy or crisis support.'],
+ ['Personal Goal Planning','Turn an idea into small steps','Help me plan one week','Choose one observable action. Reserve two short windows in your calendar and choose a smaller fallback for a busy day. Review what helped on Sunday.','No health assessments.'],
+ ['ASCEND Resource Discovery','Find your way around ASCEND','Where can I practise with peers?','Open Community and choose Communication. Share a short introduction for feedback, or try Communication Practice in Challenges.','Suggestions only. Check listing details before booking.']
+]

@@ -1,0 +1,13 @@
+.git
+.next
+.env*
+.preview-key
+node_modules
+local
+*.sqlite*
+**/*.sqlite*
+*.tsbuildinfo
+test-results
+playwright-report
+docs
+*.md
